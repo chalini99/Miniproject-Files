@@ -1,0 +1,5011 @@
+{
+  "format_version": "1.0",
+  "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+  "model_revision": "local_or_default",
+  "embedding_dim": 384,
+  "num_documents": 1000,
+  "text_field": "normalized_text",
+  "normalized": true,
+  "documents": [
+    {
+      "vector_id": 0,
+      "doc_id": "doc_00001",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 1,
+      "doc_id": "doc_00002",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 2,
+      "doc_id": "doc_00003",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 3,
+      "doc_id": "doc_00004",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 4,
+      "doc_id": "doc_00005",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 5,
+      "doc_id": "doc_00006",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 6,
+      "doc_id": "doc_00007",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 7,
+      "doc_id": "doc_00008",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 8,
+      "doc_id": "doc_00009",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 9,
+      "doc_id": "doc_00010",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 10,
+      "doc_id": "doc_00011",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 11,
+      "doc_id": "doc_00012",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 12,
+      "doc_id": "doc_00013",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 13,
+      "doc_id": "doc_00014",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 14,
+      "doc_id": "doc_00015",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 15,
+      "doc_id": "doc_00016",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 16,
+      "doc_id": "doc_00017",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 17,
+      "doc_id": "doc_00018",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 18,
+      "doc_id": "doc_00019",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 19,
+      "doc_id": "doc_00020",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 20,
+      "doc_id": "doc_00021",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 21,
+      "doc_id": "doc_00022",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 22,
+      "doc_id": "doc_00023",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 23,
+      "doc_id": "doc_00024",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 24,
+      "doc_id": "doc_00025",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 25,
+      "doc_id": "doc_00026",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 26,
+      "doc_id": "doc_00027",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 27,
+      "doc_id": "doc_00028",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 28,
+      "doc_id": "doc_00029",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 29,
+      "doc_id": "doc_00030",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 30,
+      "doc_id": "doc_00031",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 31,
+      "doc_id": "doc_00032",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 32,
+      "doc_id": "doc_00033",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 33,
+      "doc_id": "doc_00034",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 34,
+      "doc_id": "doc_00035",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 35,
+      "doc_id": "doc_00036",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 36,
+      "doc_id": "doc_00037",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 37,
+      "doc_id": "doc_00038",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 38,
+      "doc_id": "doc_00039",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 39,
+      "doc_id": "doc_00040",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 40,
+      "doc_id": "doc_00041",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 41,
+      "doc_id": "doc_00042",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 42,
+      "doc_id": "doc_00043",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 43,
+      "doc_id": "doc_00044",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 44,
+      "doc_id": "doc_00045",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 45,
+      "doc_id": "doc_00046",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 46,
+      "doc_id": "doc_00047",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 47,
+      "doc_id": "doc_00048",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 48,
+      "doc_id": "doc_00049",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 49,
+      "doc_id": "doc_00050",
+      "category": "alt.atheism"
+    },
+    {
+      "vector_id": 50,
+      "doc_id": "doc_00051",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 51,
+      "doc_id": "doc_00052",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 52,
+      "doc_id": "doc_00053",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 53,
+      "doc_id": "doc_00054",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 54,
+      "doc_id": "doc_00055",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 55,
+      "doc_id": "doc_00056",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 56,
+      "doc_id": "doc_00057",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 57,
+      "doc_id": "doc_00058",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 58,
+      "doc_id": "doc_00059",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 59,
+      "doc_id": "doc_00060",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 60,
+      "doc_id": "doc_00061",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 61,
+      "doc_id": "doc_00062",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 62,
+      "doc_id": "doc_00063",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 63,
+      "doc_id": "doc_00064",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 64,
+      "doc_id": "doc_00065",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 65,
+      "doc_id": "doc_00066",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 66,
+      "doc_id": "doc_00067",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 67,
+      "doc_id": "doc_00068",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 68,
+      "doc_id": "doc_00069",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 69,
+      "doc_id": "doc_00070",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 70,
+      "doc_id": "doc_00071",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 71,
+      "doc_id": "doc_00072",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 72,
+      "doc_id": "doc_00073",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 73,
+      "doc_id": "doc_00074",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 74,
+      "doc_id": "doc_00075",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 75,
+      "doc_id": "doc_00076",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 76,
+      "doc_id": "doc_00077",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 77,
+      "doc_id": "doc_00078",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 78,
+      "doc_id": "doc_00079",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 79,
+      "doc_id": "doc_00080",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 80,
+      "doc_id": "doc_00081",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 81,
+      "doc_id": "doc_00082",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 82,
+      "doc_id": "doc_00083",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 83,
+      "doc_id": "doc_00084",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 84,
+      "doc_id": "doc_00085",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 85,
+      "doc_id": "doc_00086",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 86,
+      "doc_id": "doc_00087",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 87,
+      "doc_id": "doc_00088",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 88,
+      "doc_id": "doc_00089",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 89,
+      "doc_id": "doc_00090",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 90,
+      "doc_id": "doc_00091",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 91,
+      "doc_id": "doc_00092",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 92,
+      "doc_id": "doc_00093",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 93,
+      "doc_id": "doc_00094",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 94,
+      "doc_id": "doc_00095",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 95,
+      "doc_id": "doc_00096",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 96,
+      "doc_id": "doc_00097",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 97,
+      "doc_id": "doc_00098",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 98,
+      "doc_id": "doc_00099",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 99,
+      "doc_id": "doc_00100",
+      "category": "comp.graphics"
+    },
+    {
+      "vector_id": 100,
+      "doc_id": "doc_00101",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 101,
+      "doc_id": "doc_00102",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 102,
+      "doc_id": "doc_00103",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 103,
+      "doc_id": "doc_00104",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 104,
+      "doc_id": "doc_00105",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 105,
+      "doc_id": "doc_00106",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 106,
+      "doc_id": "doc_00107",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 107,
+      "doc_id": "doc_00108",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 108,
+      "doc_id": "doc_00109",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 109,
+      "doc_id": "doc_00110",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 110,
+      "doc_id": "doc_00111",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 111,
+      "doc_id": "doc_00112",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 112,
+      "doc_id": "doc_00113",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 113,
+      "doc_id": "doc_00114",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 114,
+      "doc_id": "doc_00115",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 115,
+      "doc_id": "doc_00116",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 116,
+      "doc_id": "doc_00117",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 117,
+      "doc_id": "doc_00118",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 118,
+      "doc_id": "doc_00119",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 119,
+      "doc_id": "doc_00120",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 120,
+      "doc_id": "doc_00121",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 121,
+      "doc_id": "doc_00122",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 122,
+      "doc_id": "doc_00123",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 123,
+      "doc_id": "doc_00124",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 124,
+      "doc_id": "doc_00125",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 125,
+      "doc_id": "doc_00126",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 126,
+      "doc_id": "doc_00127",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 127,
+      "doc_id": "doc_00128",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 128,
+      "doc_id": "doc_00129",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 129,
+      "doc_id": "doc_00130",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 130,
+      "doc_id": "doc_00131",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 131,
+      "doc_id": "doc_00132",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 132,
+      "doc_id": "doc_00133",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 133,
+      "doc_id": "doc_00134",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 134,
+      "doc_id": "doc_00135",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 135,
+      "doc_id": "doc_00136",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 136,
+      "doc_id": "doc_00137",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 137,
+      "doc_id": "doc_00138",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 138,
+      "doc_id": "doc_00139",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 139,
+      "doc_id": "doc_00140",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 140,
+      "doc_id": "doc_00141",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 141,
+      "doc_id": "doc_00142",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 142,
+      "doc_id": "doc_00143",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 143,
+      "doc_id": "doc_00144",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 144,
+      "doc_id": "doc_00145",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 145,
+      "doc_id": "doc_00146",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 146,
+      "doc_id": "doc_00147",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 147,
+      "doc_id": "doc_00148",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 148,
+      "doc_id": "doc_00149",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 149,
+      "doc_id": "doc_00150",
+      "category": "comp.os.ms-windows.misc"
+    },
+    {
+      "vector_id": 150,
+      "doc_id": "doc_00151",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 151,
+      "doc_id": "doc_00152",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 152,
+      "doc_id": "doc_00153",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 153,
+      "doc_id": "doc_00154",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 154,
+      "doc_id": "doc_00155",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 155,
+      "doc_id": "doc_00156",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 156,
+      "doc_id": "doc_00157",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 157,
+      "doc_id": "doc_00158",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 158,
+      "doc_id": "doc_00159",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 159,
+      "doc_id": "doc_00160",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 160,
+      "doc_id": "doc_00161",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 161,
+      "doc_id": "doc_00162",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 162,
+      "doc_id": "doc_00163",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 163,
+      "doc_id": "doc_00164",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 164,
+      "doc_id": "doc_00165",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 165,
+      "doc_id": "doc_00166",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 166,
+      "doc_id": "doc_00167",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 167,
+      "doc_id": "doc_00168",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 168,
+      "doc_id": "doc_00169",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 169,
+      "doc_id": "doc_00170",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 170,
+      "doc_id": "doc_00171",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 171,
+      "doc_id": "doc_00172",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 172,
+      "doc_id": "doc_00173",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 173,
+      "doc_id": "doc_00174",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 174,
+      "doc_id": "doc_00175",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 175,
+      "doc_id": "doc_00176",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 176,
+      "doc_id": "doc_00177",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 177,
+      "doc_id": "doc_00178",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 178,
+      "doc_id": "doc_00179",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 179,
+      "doc_id": "doc_00180",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 180,
+      "doc_id": "doc_00181",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 181,
+      "doc_id": "doc_00182",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 182,
+      "doc_id": "doc_00183",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 183,
+      "doc_id": "doc_00184",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 184,
+      "doc_id": "doc_00185",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 185,
+      "doc_id": "doc_00186",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 186,
+      "doc_id": "doc_00187",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 187,
+      "doc_id": "doc_00188",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 188,
+      "doc_id": "doc_00189",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 189,
+      "doc_id": "doc_00190",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 190,
+      "doc_id": "doc_00191",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 191,
+      "doc_id": "doc_00192",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 192,
+      "doc_id": "doc_00193",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 193,
+      "doc_id": "doc_00194",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 194,
+      "doc_id": "doc_00195",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 195,
+      "doc_id": "doc_00196",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 196,
+      "doc_id": "doc_00197",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 197,
+      "doc_id": "doc_00198",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 198,
+      "doc_id": "doc_00199",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 199,
+      "doc_id": "doc_00200",
+      "category": "comp.sys.ibm.pc.hardware"
+    },
+    {
+      "vector_id": 200,
+      "doc_id": "doc_00201",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 201,
+      "doc_id": "doc_00202",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 202,
+      "doc_id": "doc_00203",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 203,
+      "doc_id": "doc_00204",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 204,
+      "doc_id": "doc_00205",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 205,
+      "doc_id": "doc_00206",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 206,
+      "doc_id": "doc_00207",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 207,
+      "doc_id": "doc_00208",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 208,
+      "doc_id": "doc_00209",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 209,
+      "doc_id": "doc_00210",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 210,
+      "doc_id": "doc_00211",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 211,
+      "doc_id": "doc_00212",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 212,
+      "doc_id": "doc_00213",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 213,
+      "doc_id": "doc_00214",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 214,
+      "doc_id": "doc_00215",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 215,
+      "doc_id": "doc_00216",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 216,
+      "doc_id": "doc_00217",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 217,
+      "doc_id": "doc_00218",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 218,
+      "doc_id": "doc_00219",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 219,
+      "doc_id": "doc_00220",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 220,
+      "doc_id": "doc_00221",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 221,
+      "doc_id": "doc_00222",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 222,
+      "doc_id": "doc_00223",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 223,
+      "doc_id": "doc_00224",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 224,
+      "doc_id": "doc_00225",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 225,
+      "doc_id": "doc_00226",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 226,
+      "doc_id": "doc_00227",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 227,
+      "doc_id": "doc_00228",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 228,
+      "doc_id": "doc_00229",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 229,
+      "doc_id": "doc_00230",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 230,
+      "doc_id": "doc_00231",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 231,
+      "doc_id": "doc_00232",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 232,
+      "doc_id": "doc_00233",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 233,
+      "doc_id": "doc_00234",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 234,
+      "doc_id": "doc_00235",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 235,
+      "doc_id": "doc_00236",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 236,
+      "doc_id": "doc_00237",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 237,
+      "doc_id": "doc_00238",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 238,
+      "doc_id": "doc_00239",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 239,
+      "doc_id": "doc_00240",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 240,
+      "doc_id": "doc_00241",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 241,
+      "doc_id": "doc_00242",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 242,
+      "doc_id": "doc_00243",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 243,
+      "doc_id": "doc_00244",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 244,
+      "doc_id": "doc_00245",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 245,
+      "doc_id": "doc_00246",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 246,
+      "doc_id": "doc_00247",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 247,
+      "doc_id": "doc_00248",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 248,
+      "doc_id": "doc_00249",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 249,
+      "doc_id": "doc_00250",
+      "category": "comp.sys.mac.hardware"
+    },
+    {
+      "vector_id": 250,
+      "doc_id": "doc_00251",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 251,
+      "doc_id": "doc_00252",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 252,
+      "doc_id": "doc_00253",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 253,
+      "doc_id": "doc_00254",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 254,
+      "doc_id": "doc_00255",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 255,
+      "doc_id": "doc_00256",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 256,
+      "doc_id": "doc_00257",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 257,
+      "doc_id": "doc_00258",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 258,
+      "doc_id": "doc_00259",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 259,
+      "doc_id": "doc_00260",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 260,
+      "doc_id": "doc_00261",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 261,
+      "doc_id": "doc_00262",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 262,
+      "doc_id": "doc_00263",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 263,
+      "doc_id": "doc_00264",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 264,
+      "doc_id": "doc_00265",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 265,
+      "doc_id": "doc_00266",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 266,
+      "doc_id": "doc_00267",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 267,
+      "doc_id": "doc_00268",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 268,
+      "doc_id": "doc_00269",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 269,
+      "doc_id": "doc_00270",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 270,
+      "doc_id": "doc_00271",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 271,
+      "doc_id": "doc_00272",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 272,
+      "doc_id": "doc_00273",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 273,
+      "doc_id": "doc_00274",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 274,
+      "doc_id": "doc_00275",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 275,
+      "doc_id": "doc_00276",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 276,
+      "doc_id": "doc_00277",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 277,
+      "doc_id": "doc_00278",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 278,
+      "doc_id": "doc_00279",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 279,
+      "doc_id": "doc_00280",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 280,
+      "doc_id": "doc_00281",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 281,
+      "doc_id": "doc_00282",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 282,
+      "doc_id": "doc_00283",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 283,
+      "doc_id": "doc_00284",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 284,
+      "doc_id": "doc_00285",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 285,
+      "doc_id": "doc_00286",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 286,
+      "doc_id": "doc_00287",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 287,
+      "doc_id": "doc_00288",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 288,
+      "doc_id": "doc_00289",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 289,
+      "doc_id": "doc_00290",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 290,
+      "doc_id": "doc_00291",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 291,
+      "doc_id": "doc_00292",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 292,
+      "doc_id": "doc_00293",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 293,
+      "doc_id": "doc_00294",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 294,
+      "doc_id": "doc_00295",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 295,
+      "doc_id": "doc_00296",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 296,
+      "doc_id": "doc_00297",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 297,
+      "doc_id": "doc_00298",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 298,
+      "doc_id": "doc_00299",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 299,
+      "doc_id": "doc_00300",
+      "category": "comp.windows.x"
+    },
+    {
+      "vector_id": 300,
+      "doc_id": "doc_00301",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 301,
+      "doc_id": "doc_00302",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 302,
+      "doc_id": "doc_00303",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 303,
+      "doc_id": "doc_00304",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 304,
+      "doc_id": "doc_00305",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 305,
+      "doc_id": "doc_00306",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 306,
+      "doc_id": "doc_00307",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 307,
+      "doc_id": "doc_00308",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 308,
+      "doc_id": "doc_00309",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 309,
+      "doc_id": "doc_00310",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 310,
+      "doc_id": "doc_00311",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 311,
+      "doc_id": "doc_00312",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 312,
+      "doc_id": "doc_00313",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 313,
+      "doc_id": "doc_00314",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 314,
+      "doc_id": "doc_00315",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 315,
+      "doc_id": "doc_00316",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 316,
+      "doc_id": "doc_00317",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 317,
+      "doc_id": "doc_00318",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 318,
+      "doc_id": "doc_00319",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 319,
+      "doc_id": "doc_00320",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 320,
+      "doc_id": "doc_00321",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 321,
+      "doc_id": "doc_00322",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 322,
+      "doc_id": "doc_00323",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 323,
+      "doc_id": "doc_00324",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 324,
+      "doc_id": "doc_00325",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 325,
+      "doc_id": "doc_00326",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 326,
+      "doc_id": "doc_00327",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 327,
+      "doc_id": "doc_00328",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 328,
+      "doc_id": "doc_00329",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 329,
+      "doc_id": "doc_00330",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 330,
+      "doc_id": "doc_00331",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 331,
+      "doc_id": "doc_00332",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 332,
+      "doc_id": "doc_00333",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 333,
+      "doc_id": "doc_00334",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 334,
+      "doc_id": "doc_00335",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 335,
+      "doc_id": "doc_00336",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 336,
+      "doc_id": "doc_00337",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 337,
+      "doc_id": "doc_00338",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 338,
+      "doc_id": "doc_00339",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 339,
+      "doc_id": "doc_00340",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 340,
+      "doc_id": "doc_00341",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 341,
+      "doc_id": "doc_00342",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 342,
+      "doc_id": "doc_00343",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 343,
+      "doc_id": "doc_00344",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 344,
+      "doc_id": "doc_00345",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 345,
+      "doc_id": "doc_00346",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 346,
+      "doc_id": "doc_00347",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 347,
+      "doc_id": "doc_00348",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 348,
+      "doc_id": "doc_00349",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 349,
+      "doc_id": "doc_00350",
+      "category": "misc.forsale"
+    },
+    {
+      "vector_id": 350,
+      "doc_id": "doc_00351",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 351,
+      "doc_id": "doc_00352",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 352,
+      "doc_id": "doc_00353",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 353,
+      "doc_id": "doc_00354",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 354,
+      "doc_id": "doc_00355",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 355,
+      "doc_id": "doc_00356",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 356,
+      "doc_id": "doc_00357",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 357,
+      "doc_id": "doc_00358",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 358,
+      "doc_id": "doc_00359",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 359,
+      "doc_id": "doc_00360",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 360,
+      "doc_id": "doc_00361",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 361,
+      "doc_id": "doc_00362",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 362,
+      "doc_id": "doc_00363",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 363,
+      "doc_id": "doc_00364",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 364,
+      "doc_id": "doc_00365",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 365,
+      "doc_id": "doc_00366",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 366,
+      "doc_id": "doc_00367",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 367,
+      "doc_id": "doc_00368",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 368,
+      "doc_id": "doc_00369",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 369,
+      "doc_id": "doc_00370",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 370,
+      "doc_id": "doc_00371",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 371,
+      "doc_id": "doc_00372",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 372,
+      "doc_id": "doc_00373",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 373,
+      "doc_id": "doc_00374",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 374,
+      "doc_id": "doc_00375",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 375,
+      "doc_id": "doc_00376",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 376,
+      "doc_id": "doc_00377",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 377,
+      "doc_id": "doc_00378",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 378,
+      "doc_id": "doc_00379",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 379,
+      "doc_id": "doc_00380",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 380,
+      "doc_id": "doc_00381",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 381,
+      "doc_id": "doc_00382",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 382,
+      "doc_id": "doc_00383",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 383,
+      "doc_id": "doc_00384",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 384,
+      "doc_id": "doc_00385",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 385,
+      "doc_id": "doc_00386",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 386,
+      "doc_id": "doc_00387",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 387,
+      "doc_id": "doc_00388",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 388,
+      "doc_id": "doc_00389",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 389,
+      "doc_id": "doc_00390",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 390,
+      "doc_id": "doc_00391",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 391,
+      "doc_id": "doc_00392",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 392,
+      "doc_id": "doc_00393",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 393,
+      "doc_id": "doc_00394",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 394,
+      "doc_id": "doc_00395",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 395,
+      "doc_id": "doc_00396",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 396,
+      "doc_id": "doc_00397",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 397,
+      "doc_id": "doc_00398",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 398,
+      "doc_id": "doc_00399",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 399,
+      "doc_id": "doc_00400",
+      "category": "rec.autos"
+    },
+    {
+      "vector_id": 400,
+      "doc_id": "doc_00401",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 401,
+      "doc_id": "doc_00402",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 402,
+      "doc_id": "doc_00403",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 403,
+      "doc_id": "doc_00404",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 404,
+      "doc_id": "doc_00405",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 405,
+      "doc_id": "doc_00406",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 406,
+      "doc_id": "doc_00407",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 407,
+      "doc_id": "doc_00408",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 408,
+      "doc_id": "doc_00409",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 409,
+      "doc_id": "doc_00410",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 410,
+      "doc_id": "doc_00411",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 411,
+      "doc_id": "doc_00412",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 412,
+      "doc_id": "doc_00413",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 413,
+      "doc_id": "doc_00414",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 414,
+      "doc_id": "doc_00415",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 415,
+      "doc_id": "doc_00416",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 416,
+      "doc_id": "doc_00417",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 417,
+      "doc_id": "doc_00418",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 418,
+      "doc_id": "doc_00419",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 419,
+      "doc_id": "doc_00420",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 420,
+      "doc_id": "doc_00421",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 421,
+      "doc_id": "doc_00422",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 422,
+      "doc_id": "doc_00423",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 423,
+      "doc_id": "doc_00424",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 424,
+      "doc_id": "doc_00425",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 425,
+      "doc_id": "doc_00426",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 426,
+      "doc_id": "doc_00427",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 427,
+      "doc_id": "doc_00428",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 428,
+      "doc_id": "doc_00429",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 429,
+      "doc_id": "doc_00430",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 430,
+      "doc_id": "doc_00431",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 431,
+      "doc_id": "doc_00432",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 432,
+      "doc_id": "doc_00433",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 433,
+      "doc_id": "doc_00434",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 434,
+      "doc_id": "doc_00435",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 435,
+      "doc_id": "doc_00436",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 436,
+      "doc_id": "doc_00437",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 437,
+      "doc_id": "doc_00438",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 438,
+      "doc_id": "doc_00439",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 439,
+      "doc_id": "doc_00440",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 440,
+      "doc_id": "doc_00441",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 441,
+      "doc_id": "doc_00442",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 442,
+      "doc_id": "doc_00443",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 443,
+      "doc_id": "doc_00444",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 444,
+      "doc_id": "doc_00445",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 445,
+      "doc_id": "doc_00446",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 446,
+      "doc_id": "doc_00447",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 447,
+      "doc_id": "doc_00448",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 448,
+      "doc_id": "doc_00449",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 449,
+      "doc_id": "doc_00450",
+      "category": "rec.motorcycles"
+    },
+    {
+      "vector_id": 450,
+      "doc_id": "doc_00451",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 451,
+      "doc_id": "doc_00452",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 452,
+      "doc_id": "doc_00453",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 453,
+      "doc_id": "doc_00454",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 454,
+      "doc_id": "doc_00455",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 455,
+      "doc_id": "doc_00456",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 456,
+      "doc_id": "doc_00457",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 457,
+      "doc_id": "doc_00458",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 458,
+      "doc_id": "doc_00459",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 459,
+      "doc_id": "doc_00460",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 460,
+      "doc_id": "doc_00461",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 461,
+      "doc_id": "doc_00462",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 462,
+      "doc_id": "doc_00463",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 463,
+      "doc_id": "doc_00464",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 464,
+      "doc_id": "doc_00465",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 465,
+      "doc_id": "doc_00466",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 466,
+      "doc_id": "doc_00467",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 467,
+      "doc_id": "doc_00468",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 468,
+      "doc_id": "doc_00469",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 469,
+      "doc_id": "doc_00470",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 470,
+      "doc_id": "doc_00471",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 471,
+      "doc_id": "doc_00472",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 472,
+      "doc_id": "doc_00473",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 473,
+      "doc_id": "doc_00474",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 474,
+      "doc_id": "doc_00475",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 475,
+      "doc_id": "doc_00476",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 476,
+      "doc_id": "doc_00477",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 477,
+      "doc_id": "doc_00478",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 478,
+      "doc_id": "doc_00479",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 479,
+      "doc_id": "doc_00480",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 480,
+      "doc_id": "doc_00481",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 481,
+      "doc_id": "doc_00482",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 482,
+      "doc_id": "doc_00483",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 483,
+      "doc_id": "doc_00484",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 484,
+      "doc_id": "doc_00485",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 485,
+      "doc_id": "doc_00486",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 486,
+      "doc_id": "doc_00487",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 487,
+      "doc_id": "doc_00488",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 488,
+      "doc_id": "doc_00489",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 489,
+      "doc_id": "doc_00490",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 490,
+      "doc_id": "doc_00491",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 491,
+      "doc_id": "doc_00492",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 492,
+      "doc_id": "doc_00493",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 493,
+      "doc_id": "doc_00494",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 494,
+      "doc_id": "doc_00495",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 495,
+      "doc_id": "doc_00496",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 496,
+      "doc_id": "doc_00497",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 497,
+      "doc_id": "doc_00498",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 498,
+      "doc_id": "doc_00499",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 499,
+      "doc_id": "doc_00500",
+      "category": "rec.sport.baseball"
+    },
+    {
+      "vector_id": 500,
+      "doc_id": "doc_00501",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 501,
+      "doc_id": "doc_00502",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 502,
+      "doc_id": "doc_00503",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 503,
+      "doc_id": "doc_00504",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 504,
+      "doc_id": "doc_00505",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 505,
+      "doc_id": "doc_00506",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 506,
+      "doc_id": "doc_00507",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 507,
+      "doc_id": "doc_00508",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 508,
+      "doc_id": "doc_00509",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 509,
+      "doc_id": "doc_00510",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 510,
+      "doc_id": "doc_00511",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 511,
+      "doc_id": "doc_00512",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 512,
+      "doc_id": "doc_00513",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 513,
+      "doc_id": "doc_00514",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 514,
+      "doc_id": "doc_00515",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 515,
+      "doc_id": "doc_00516",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 516,
+      "doc_id": "doc_00517",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 517,
+      "doc_id": "doc_00518",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 518,
+      "doc_id": "doc_00519",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 519,
+      "doc_id": "doc_00520",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 520,
+      "doc_id": "doc_00521",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 521,
+      "doc_id": "doc_00522",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 522,
+      "doc_id": "doc_00523",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 523,
+      "doc_id": "doc_00524",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 524,
+      "doc_id": "doc_00525",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 525,
+      "doc_id": "doc_00526",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 526,
+      "doc_id": "doc_00527",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 527,
+      "doc_id": "doc_00528",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 528,
+      "doc_id": "doc_00529",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 529,
+      "doc_id": "doc_00530",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 530,
+      "doc_id": "doc_00531",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 531,
+      "doc_id": "doc_00532",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 532,
+      "doc_id": "doc_00533",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 533,
+      "doc_id": "doc_00534",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 534,
+      "doc_id": "doc_00535",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 535,
+      "doc_id": "doc_00536",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 536,
+      "doc_id": "doc_00537",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 537,
+      "doc_id": "doc_00538",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 538,
+      "doc_id": "doc_00539",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 539,
+      "doc_id": "doc_00540",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 540,
+      "doc_id": "doc_00541",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 541,
+      "doc_id": "doc_00542",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 542,
+      "doc_id": "doc_00543",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 543,
+      "doc_id": "doc_00544",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 544,
+      "doc_id": "doc_00545",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 545,
+      "doc_id": "doc_00546",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 546,
+      "doc_id": "doc_00547",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 547,
+      "doc_id": "doc_00548",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 548,
+      "doc_id": "doc_00549",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 549,
+      "doc_id": "doc_00550",
+      "category": "rec.sport.hockey"
+    },
+    {
+      "vector_id": 550,
+      "doc_id": "doc_00551",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 551,
+      "doc_id": "doc_00552",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 552,
+      "doc_id": "doc_00553",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 553,
+      "doc_id": "doc_00554",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 554,
+      "doc_id": "doc_00555",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 555,
+      "doc_id": "doc_00556",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 556,
+      "doc_id": "doc_00557",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 557,
+      "doc_id": "doc_00558",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 558,
+      "doc_id": "doc_00559",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 559,
+      "doc_id": "doc_00560",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 560,
+      "doc_id": "doc_00561",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 561,
+      "doc_id": "doc_00562",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 562,
+      "doc_id": "doc_00563",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 563,
+      "doc_id": "doc_00564",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 564,
+      "doc_id": "doc_00565",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 565,
+      "doc_id": "doc_00566",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 566,
+      "doc_id": "doc_00567",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 567,
+      "doc_id": "doc_00568",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 568,
+      "doc_id": "doc_00569",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 569,
+      "doc_id": "doc_00570",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 570,
+      "doc_id": "doc_00571",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 571,
+      "doc_id": "doc_00572",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 572,
+      "doc_id": "doc_00573",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 573,
+      "doc_id": "doc_00574",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 574,
+      "doc_id": "doc_00575",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 575,
+      "doc_id": "doc_00576",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 576,
+      "doc_id": "doc_00577",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 577,
+      "doc_id": "doc_00578",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 578,
+      "doc_id": "doc_00579",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 579,
+      "doc_id": "doc_00580",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 580,
+      "doc_id": "doc_00581",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 581,
+      "doc_id": "doc_00582",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 582,
+      "doc_id": "doc_00583",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 583,
+      "doc_id": "doc_00584",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 584,
+      "doc_id": "doc_00585",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 585,
+      "doc_id": "doc_00586",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 586,
+      "doc_id": "doc_00587",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 587,
+      "doc_id": "doc_00588",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 588,
+      "doc_id": "doc_00589",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 589,
+      "doc_id": "doc_00590",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 590,
+      "doc_id": "doc_00591",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 591,
+      "doc_id": "doc_00592",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 592,
+      "doc_id": "doc_00593",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 593,
+      "doc_id": "doc_00594",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 594,
+      "doc_id": "doc_00595",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 595,
+      "doc_id": "doc_00596",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 596,
+      "doc_id": "doc_00597",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 597,
+      "doc_id": "doc_00598",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 598,
+      "doc_id": "doc_00599",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 599,
+      "doc_id": "doc_00600",
+      "category": "sci.crypt"
+    },
+    {
+      "vector_id": 600,
+      "doc_id": "doc_00601",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 601,
+      "doc_id": "doc_00602",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 602,
+      "doc_id": "doc_00603",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 603,
+      "doc_id": "doc_00604",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 604,
+      "doc_id": "doc_00605",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 605,
+      "doc_id": "doc_00606",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 606,
+      "doc_id": "doc_00607",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 607,
+      "doc_id": "doc_00608",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 608,
+      "doc_id": "doc_00609",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 609,
+      "doc_id": "doc_00610",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 610,
+      "doc_id": "doc_00611",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 611,
+      "doc_id": "doc_00612",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 612,
+      "doc_id": "doc_00613",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 613,
+      "doc_id": "doc_00614",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 614,
+      "doc_id": "doc_00615",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 615,
+      "doc_id": "doc_00616",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 616,
+      "doc_id": "doc_00617",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 617,
+      "doc_id": "doc_00618",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 618,
+      "doc_id": "doc_00619",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 619,
+      "doc_id": "doc_00620",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 620,
+      "doc_id": "doc_00621",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 621,
+      "doc_id": "doc_00622",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 622,
+      "doc_id": "doc_00623",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 623,
+      "doc_id": "doc_00624",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 624,
+      "doc_id": "doc_00625",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 625,
+      "doc_id": "doc_00626",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 626,
+      "doc_id": "doc_00627",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 627,
+      "doc_id": "doc_00628",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 628,
+      "doc_id": "doc_00629",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 629,
+      "doc_id": "doc_00630",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 630,
+      "doc_id": "doc_00631",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 631,
+      "doc_id": "doc_00632",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 632,
+      "doc_id": "doc_00633",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 633,
+      "doc_id": "doc_00634",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 634,
+      "doc_id": "doc_00635",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 635,
+      "doc_id": "doc_00636",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 636,
+      "doc_id": "doc_00637",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 637,
+      "doc_id": "doc_00638",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 638,
+      "doc_id": "doc_00639",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 639,
+      "doc_id": "doc_00640",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 640,
+      "doc_id": "doc_00641",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 641,
+      "doc_id": "doc_00642",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 642,
+      "doc_id": "doc_00643",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 643,
+      "doc_id": "doc_00644",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 644,
+      "doc_id": "doc_00645",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 645,
+      "doc_id": "doc_00646",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 646,
+      "doc_id": "doc_00647",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 647,
+      "doc_id": "doc_00648",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 648,
+      "doc_id": "doc_00649",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 649,
+      "doc_id": "doc_00650",
+      "category": "sci.electronics"
+    },
+    {
+      "vector_id": 650,
+      "doc_id": "doc_00651",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 651,
+      "doc_id": "doc_00652",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 652,
+      "doc_id": "doc_00653",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 653,
+      "doc_id": "doc_00654",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 654,
+      "doc_id": "doc_00655",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 655,
+      "doc_id": "doc_00656",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 656,
+      "doc_id": "doc_00657",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 657,
+      "doc_id": "doc_00658",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 658,
+      "doc_id": "doc_00659",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 659,
+      "doc_id": "doc_00660",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 660,
+      "doc_id": "doc_00661",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 661,
+      "doc_id": "doc_00662",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 662,
+      "doc_id": "doc_00663",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 663,
+      "doc_id": "doc_00664",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 664,
+      "doc_id": "doc_00665",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 665,
+      "doc_id": "doc_00666",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 666,
+      "doc_id": "doc_00667",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 667,
+      "doc_id": "doc_00668",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 668,
+      "doc_id": "doc_00669",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 669,
+      "doc_id": "doc_00670",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 670,
+      "doc_id": "doc_00671",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 671,
+      "doc_id": "doc_00672",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 672,
+      "doc_id": "doc_00673",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 673,
+      "doc_id": "doc_00674",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 674,
+      "doc_id": "doc_00675",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 675,
+      "doc_id": "doc_00676",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 676,
+      "doc_id": "doc_00677",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 677,
+      "doc_id": "doc_00678",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 678,
+      "doc_id": "doc_00679",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 679,
+      "doc_id": "doc_00680",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 680,
+      "doc_id": "doc_00681",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 681,
+      "doc_id": "doc_00682",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 682,
+      "doc_id": "doc_00683",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 683,
+      "doc_id": "doc_00684",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 684,
+      "doc_id": "doc_00685",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 685,
+      "doc_id": "doc_00686",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 686,
+      "doc_id": "doc_00687",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 687,
+      "doc_id": "doc_00688",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 688,
+      "doc_id": "doc_00689",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 689,
+      "doc_id": "doc_00690",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 690,
+      "doc_id": "doc_00691",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 691,
+      "doc_id": "doc_00692",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 692,
+      "doc_id": "doc_00693",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 693,
+      "doc_id": "doc_00694",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 694,
+      "doc_id": "doc_00695",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 695,
+      "doc_id": "doc_00696",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 696,
+      "doc_id": "doc_00697",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 697,
+      "doc_id": "doc_00698",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 698,
+      "doc_id": "doc_00699",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 699,
+      "doc_id": "doc_00700",
+      "category": "sci.med"
+    },
+    {
+      "vector_id": 700,
+      "doc_id": "doc_00701",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 701,
+      "doc_id": "doc_00702",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 702,
+      "doc_id": "doc_00703",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 703,
+      "doc_id": "doc_00704",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 704,
+      "doc_id": "doc_00705",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 705,
+      "doc_id": "doc_00706",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 706,
+      "doc_id": "doc_00707",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 707,
+      "doc_id": "doc_00708",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 708,
+      "doc_id": "doc_00709",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 709,
+      "doc_id": "doc_00710",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 710,
+      "doc_id": "doc_00711",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 711,
+      "doc_id": "doc_00712",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 712,
+      "doc_id": "doc_00713",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 713,
+      "doc_id": "doc_00714",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 714,
+      "doc_id": "doc_00715",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 715,
+      "doc_id": "doc_00716",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 716,
+      "doc_id": "doc_00717",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 717,
+      "doc_id": "doc_00718",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 718,
+      "doc_id": "doc_00719",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 719,
+      "doc_id": "doc_00720",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 720,
+      "doc_id": "doc_00721",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 721,
+      "doc_id": "doc_00722",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 722,
+      "doc_id": "doc_00723",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 723,
+      "doc_id": "doc_00724",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 724,
+      "doc_id": "doc_00725",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 725,
+      "doc_id": "doc_00726",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 726,
+      "doc_id": "doc_00727",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 727,
+      "doc_id": "doc_00728",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 728,
+      "doc_id": "doc_00729",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 729,
+      "doc_id": "doc_00730",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 730,
+      "doc_id": "doc_00731",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 731,
+      "doc_id": "doc_00732",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 732,
+      "doc_id": "doc_00733",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 733,
+      "doc_id": "doc_00734",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 734,
+      "doc_id": "doc_00735",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 735,
+      "doc_id": "doc_00736",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 736,
+      "doc_id": "doc_00737",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 737,
+      "doc_id": "doc_00738",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 738,
+      "doc_id": "doc_00739",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 739,
+      "doc_id": "doc_00740",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 740,
+      "doc_id": "doc_00741",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 741,
+      "doc_id": "doc_00742",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 742,
+      "doc_id": "doc_00743",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 743,
+      "doc_id": "doc_00744",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 744,
+      "doc_id": "doc_00745",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 745,
+      "doc_id": "doc_00746",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 746,
+      "doc_id": "doc_00747",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 747,
+      "doc_id": "doc_00748",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 748,
+      "doc_id": "doc_00749",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 749,
+      "doc_id": "doc_00750",
+      "category": "sci.space"
+    },
+    {
+      "vector_id": 750,
+      "doc_id": "doc_00751",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 751,
+      "doc_id": "doc_00752",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 752,
+      "doc_id": "doc_00753",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 753,
+      "doc_id": "doc_00754",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 754,
+      "doc_id": "doc_00755",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 755,
+      "doc_id": "doc_00756",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 756,
+      "doc_id": "doc_00757",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 757,
+      "doc_id": "doc_00758",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 758,
+      "doc_id": "doc_00759",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 759,
+      "doc_id": "doc_00760",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 760,
+      "doc_id": "doc_00761",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 761,
+      "doc_id": "doc_00762",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 762,
+      "doc_id": "doc_00763",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 763,
+      "doc_id": "doc_00764",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 764,
+      "doc_id": "doc_00765",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 765,
+      "doc_id": "doc_00766",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 766,
+      "doc_id": "doc_00767",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 767,
+      "doc_id": "doc_00768",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 768,
+      "doc_id": "doc_00769",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 769,
+      "doc_id": "doc_00770",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 770,
+      "doc_id": "doc_00771",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 771,
+      "doc_id": "doc_00772",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 772,
+      "doc_id": "doc_00773",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 773,
+      "doc_id": "doc_00774",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 774,
+      "doc_id": "doc_00775",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 775,
+      "doc_id": "doc_00776",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 776,
+      "doc_id": "doc_00777",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 777,
+      "doc_id": "doc_00778",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 778,
+      "doc_id": "doc_00779",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 779,
+      "doc_id": "doc_00780",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 780,
+      "doc_id": "doc_00781",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 781,
+      "doc_id": "doc_00782",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 782,
+      "doc_id": "doc_00783",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 783,
+      "doc_id": "doc_00784",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 784,
+      "doc_id": "doc_00785",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 785,
+      "doc_id": "doc_00786",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 786,
+      "doc_id": "doc_00787",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 787,
+      "doc_id": "doc_00788",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 788,
+      "doc_id": "doc_00789",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 789,
+      "doc_id": "doc_00790",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 790,
+      "doc_id": "doc_00791",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 791,
+      "doc_id": "doc_00792",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 792,
+      "doc_id": "doc_00793",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 793,
+      "doc_id": "doc_00794",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 794,
+      "doc_id": "doc_00795",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 795,
+      "doc_id": "doc_00796",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 796,
+      "doc_id": "doc_00797",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 797,
+      "doc_id": "doc_00798",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 798,
+      "doc_id": "doc_00799",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 799,
+      "doc_id": "doc_00800",
+      "category": "soc.religion.christian"
+    },
+    {
+      "vector_id": 800,
+      "doc_id": "doc_00801",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 801,
+      "doc_id": "doc_00802",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 802,
+      "doc_id": "doc_00803",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 803,
+      "doc_id": "doc_00804",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 804,
+      "doc_id": "doc_00805",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 805,
+      "doc_id": "doc_00806",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 806,
+      "doc_id": "doc_00807",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 807,
+      "doc_id": "doc_00808",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 808,
+      "doc_id": "doc_00809",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 809,
+      "doc_id": "doc_00810",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 810,
+      "doc_id": "doc_00811",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 811,
+      "doc_id": "doc_00812",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 812,
+      "doc_id": "doc_00813",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 813,
+      "doc_id": "doc_00814",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 814,
+      "doc_id": "doc_00815",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 815,
+      "doc_id": "doc_00816",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 816,
+      "doc_id": "doc_00817",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 817,
+      "doc_id": "doc_00818",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 818,
+      "doc_id": "doc_00819",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 819,
+      "doc_id": "doc_00820",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 820,
+      "doc_id": "doc_00821",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 821,
+      "doc_id": "doc_00822",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 822,
+      "doc_id": "doc_00823",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 823,
+      "doc_id": "doc_00824",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 824,
+      "doc_id": "doc_00825",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 825,
+      "doc_id": "doc_00826",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 826,
+      "doc_id": "doc_00827",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 827,
+      "doc_id": "doc_00828",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 828,
+      "doc_id": "doc_00829",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 829,
+      "doc_id": "doc_00830",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 830,
+      "doc_id": "doc_00831",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 831,
+      "doc_id": "doc_00832",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 832,
+      "doc_id": "doc_00833",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 833,
+      "doc_id": "doc_00834",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 834,
+      "doc_id": "doc_00835",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 835,
+      "doc_id": "doc_00836",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 836,
+      "doc_id": "doc_00837",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 837,
+      "doc_id": "doc_00838",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 838,
+      "doc_id": "doc_00839",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 839,
+      "doc_id": "doc_00840",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 840,
+      "doc_id": "doc_00841",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 841,
+      "doc_id": "doc_00842",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 842,
+      "doc_id": "doc_00843",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 843,
+      "doc_id": "doc_00844",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 844,
+      "doc_id": "doc_00845",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 845,
+      "doc_id": "doc_00846",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 846,
+      "doc_id": "doc_00847",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 847,
+      "doc_id": "doc_00848",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 848,
+      "doc_id": "doc_00849",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 849,
+      "doc_id": "doc_00850",
+      "category": "talk.politics.guns"
+    },
+    {
+      "vector_id": 850,
+      "doc_id": "doc_00851",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 851,
+      "doc_id": "doc_00852",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 852,
+      "doc_id": "doc_00853",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 853,
+      "doc_id": "doc_00854",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 854,
+      "doc_id": "doc_00855",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 855,
+      "doc_id": "doc_00856",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 856,
+      "doc_id": "doc_00857",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 857,
+      "doc_id": "doc_00858",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 858,
+      "doc_id": "doc_00859",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 859,
+      "doc_id": "doc_00860",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 860,
+      "doc_id": "doc_00861",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 861,
+      "doc_id": "doc_00862",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 862,
+      "doc_id": "doc_00863",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 863,
+      "doc_id": "doc_00864",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 864,
+      "doc_id": "doc_00865",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 865,
+      "doc_id": "doc_00866",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 866,
+      "doc_id": "doc_00867",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 867,
+      "doc_id": "doc_00868",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 868,
+      "doc_id": "doc_00869",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 869,
+      "doc_id": "doc_00870",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 870,
+      "doc_id": "doc_00871",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 871,
+      "doc_id": "doc_00872",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 872,
+      "doc_id": "doc_00873",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 873,
+      "doc_id": "doc_00874",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 874,
+      "doc_id": "doc_00875",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 875,
+      "doc_id": "doc_00876",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 876,
+      "doc_id": "doc_00877",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 877,
+      "doc_id": "doc_00878",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 878,
+      "doc_id": "doc_00879",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 879,
+      "doc_id": "doc_00880",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 880,
+      "doc_id": "doc_00881",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 881,
+      "doc_id": "doc_00882",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 882,
+      "doc_id": "doc_00883",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 883,
+      "doc_id": "doc_00884",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 884,
+      "doc_id": "doc_00885",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 885,
+      "doc_id": "doc_00886",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 886,
+      "doc_id": "doc_00887",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 887,
+      "doc_id": "doc_00888",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 888,
+      "doc_id": "doc_00889",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 889,
+      "doc_id": "doc_00890",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 890,
+      "doc_id": "doc_00891",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 891,
+      "doc_id": "doc_00892",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 892,
+      "doc_id": "doc_00893",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 893,
+      "doc_id": "doc_00894",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 894,
+      "doc_id": "doc_00895",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 895,
+      "doc_id": "doc_00896",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 896,
+      "doc_id": "doc_00897",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 897,
+      "doc_id": "doc_00898",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 898,
+      "doc_id": "doc_00899",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 899,
+      "doc_id": "doc_00900",
+      "category": "talk.politics.mideast"
+    },
+    {
+      "vector_id": 900,
+      "doc_id": "doc_00901",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 901,
+      "doc_id": "doc_00902",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 902,
+      "doc_id": "doc_00903",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 903,
+      "doc_id": "doc_00904",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 904,
+      "doc_id": "doc_00905",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 905,
+      "doc_id": "doc_00906",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 906,
+      "doc_id": "doc_00907",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 907,
+      "doc_id": "doc_00908",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 908,
+      "doc_id": "doc_00909",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 909,
+      "doc_id": "doc_00910",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 910,
+      "doc_id": "doc_00911",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 911,
+      "doc_id": "doc_00912",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 912,
+      "doc_id": "doc_00913",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 913,
+      "doc_id": "doc_00914",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 914,
+      "doc_id": "doc_00915",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 915,
+      "doc_id": "doc_00916",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 916,
+      "doc_id": "doc_00917",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 917,
+      "doc_id": "doc_00918",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 918,
+      "doc_id": "doc_00919",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 919,
+      "doc_id": "doc_00920",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 920,
+      "doc_id": "doc_00921",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 921,
+      "doc_id": "doc_00922",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 922,
+      "doc_id": "doc_00923",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 923,
+      "doc_id": "doc_00924",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 924,
+      "doc_id": "doc_00925",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 925,
+      "doc_id": "doc_00926",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 926,
+      "doc_id": "doc_00927",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 927,
+      "doc_id": "doc_00928",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 928,
+      "doc_id": "doc_00929",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 929,
+      "doc_id": "doc_00930",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 930,
+      "doc_id": "doc_00931",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 931,
+      "doc_id": "doc_00932",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 932,
+      "doc_id": "doc_00933",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 933,
+      "doc_id": "doc_00934",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 934,
+      "doc_id": "doc_00935",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 935,
+      "doc_id": "doc_00936",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 936,
+      "doc_id": "doc_00937",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 937,
+      "doc_id": "doc_00938",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 938,
+      "doc_id": "doc_00939",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 939,
+      "doc_id": "doc_00940",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 940,
+      "doc_id": "doc_00941",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 941,
+      "doc_id": "doc_00942",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 942,
+      "doc_id": "doc_00943",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 943,
+      "doc_id": "doc_00944",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 944,
+      "doc_id": "doc_00945",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 945,
+      "doc_id": "doc_00946",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 946,
+      "doc_id": "doc_00947",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 947,
+      "doc_id": "doc_00948",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 948,
+      "doc_id": "doc_00949",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 949,
+      "doc_id": "doc_00950",
+      "category": "talk.politics.misc"
+    },
+    {
+      "vector_id": 950,
+      "doc_id": "doc_00951",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 951,
+      "doc_id": "doc_00952",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 952,
+      "doc_id": "doc_00953",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 953,
+      "doc_id": "doc_00954",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 954,
+      "doc_id": "doc_00955",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 955,
+      "doc_id": "doc_00956",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 956,
+      "doc_id": "doc_00957",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 957,
+      "doc_id": "doc_00958",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 958,
+      "doc_id": "doc_00959",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 959,
+      "doc_id": "doc_00960",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 960,
+      "doc_id": "doc_00961",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 961,
+      "doc_id": "doc_00962",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 962,
+      "doc_id": "doc_00963",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 963,
+      "doc_id": "doc_00964",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 964,
+      "doc_id": "doc_00965",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 965,
+      "doc_id": "doc_00966",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 966,
+      "doc_id": "doc_00967",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 967,
+      "doc_id": "doc_00968",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 968,
+      "doc_id": "doc_00969",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 969,
+      "doc_id": "doc_00970",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 970,
+      "doc_id": "doc_00971",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 971,
+      "doc_id": "doc_00972",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 972,
+      "doc_id": "doc_00973",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 973,
+      "doc_id": "doc_00974",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 974,
+      "doc_id": "doc_00975",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 975,
+      "doc_id": "doc_00976",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 976,
+      "doc_id": "doc_00977",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 977,
+      "doc_id": "doc_00978",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 978,
+      "doc_id": "doc_00979",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 979,
+      "doc_id": "doc_00980",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 980,
+      "doc_id": "doc_00981",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 981,
+      "doc_id": "doc_00982",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 982,
+      "doc_id": "doc_00983",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 983,
+      "doc_id": "doc_00984",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 984,
+      "doc_id": "doc_00985",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 985,
+      "doc_id": "doc_00986",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 986,
+      "doc_id": "doc_00987",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 987,
+      "doc_id": "doc_00988",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 988,
+      "doc_id": "doc_00989",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 989,
+      "doc_id": "doc_00990",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 990,
+      "doc_id": "doc_00991",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 991,
+      "doc_id": "doc_00992",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 992,
+      "doc_id": "doc_00993",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 993,
+      "doc_id": "doc_00994",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 994,
+      "doc_id": "doc_00995",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 995,
+      "doc_id": "doc_00996",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 996,
+      "doc_id": "doc_00997",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 997,
+      "doc_id": "doc_00998",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 998,
+      "doc_id": "doc_00999",
+      "category": "talk.religion.misc"
+    },
+    {
+      "vector_id": 999,
+      "doc_id": "doc_01000",
+      "category": "talk.religion.misc"
+    }
+  ]
+}
