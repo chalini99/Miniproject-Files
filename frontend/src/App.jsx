@@ -16,8 +16,7 @@ import {
 import "./App.css";
 
 const API_CANDIDATES = [
-  "http://127.0.0.1:8000",
-  "http://127.0.0.1:8001",
+  "https://miniproject-files.onrender.com",
 ];
 
 const modes = [
