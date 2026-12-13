@@ -1,0 +1,10 @@
+pytest
+ruff
+scikit-learn
+nltk
+numpy
+sentence-transformers
+faiss-cpu
+langgraph
+fastapi
+uvicorn
