@@ -71,7 +71,7 @@ function App() {
   const [apiBase, setApiBase] = useState(API_CANDIDATES[0]);
   const [workspace, setWorkspace] = useState("search");
   const [query, setQuery] = useState("");
-  const [mode, setMode] = useState("hybrid");
+  const [mode, setMode] = useState("bm25");
   const [topK, setTopK] = useState(5);
   const [result, setResult] = useState(null);
   const [loading, setLoading] = useState(false);

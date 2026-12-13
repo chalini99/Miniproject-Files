@@ -57,7 +57,7 @@ search_graph = build_search_graph(pipeline)
 
 class SearchRequest(BaseModel):
     query: str = Field(min_length=1, max_length=1000)
-    mode: str = "hybrid"
+    mode: str = "bm25"
     top_k: StrictInt = Field(default=5, ge=1, le=20)
 
 
