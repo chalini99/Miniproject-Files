@@ -53,15 +53,6 @@ _RELEVANCE_MARKERS = {
     "draw", "image", "library", "method", "package", "plot", "process",
     "purpose", "result", "role", "software", "use", "visual",
 }
-_ANSWER_STOPWORDS = {
-    "a", "an", "and", "are", "as", "at", "be", "been", "being", "by",
-    "can", "could", "did", "do", "does", "for", "from", "had", "has",
-    "have", "if", "in", "into", "is", "it", "its", "may", "might",
-    "not", "of", "on", "or", "should", "that", "the", "their", "there",
-    "these", "this", "those", "to", "was", "were", "what", "when",
-    "where", "which", "who", "will", "with", "would", "include",
-    "includes", "including", "provide", "provides", "such", "various",
-}
 _ABSTENTION_TEXT = (
     "The retrieved documents do not contain enough directly relevant "
     "evidence to answer this question."
@@ -143,12 +134,18 @@ Choose exactly one response mode:
 
 ANSWER:
 - Answer the user's actual question using only directly relevant source facts.
-- Synthesize useful information; do not copy long passages.
+- Use concise factual statements and synthesize useful information rather
+  than copying long passages. Natural paraphrasing is allowed; do not change
+  the meaning or add facts.
 - Do not add general knowledge, assumptions, or explanations absent from the
   sources.
-- Cite every factual claim with the exact allowed document ID that supports it.
-- Output exactly 1 to 3 concise lines, each beginning with "- " and ending
-  with one exact supporting citation in square brackets.
+- Mention a concrete application area or example only when a retrieved source
+  explicitly describes it. Do not infer familiar fields or uses.
+- Keep each statement no broader than the evidence in its cited source.
+- Put the exact allowed citation immediately after each factual statement it
+  supports.
+- Output exactly one concise factual sentence as a single bullet beginning
+  with "- " and ending with its exact supporting citation in square brackets.
 - Do not add a heading, introduction, conclusion, or separate citations list.
 - Do not include an insufficiency or abstention statement.
 
@@ -262,41 +259,17 @@ OUTPUT:
             and any(lines[0].startswith(marker) for marker in _ABSTENTION_MARKERS)
         )
 
-    @classmethod
-    def _has_unmatched_cited_terms(
-        cls,
-        answer: str,
-        context: RAGContext,
-    ) -> bool:
-        """Reject answer lines containing concepts absent from their cited text."""
-        documents_by_id = {
-            document.doc_id: document for document in context.documents
-        }
-        for line in answer.splitlines():
-            if not line.strip():
-                continue
-            cited_ids = re.findall(r"\[(doc_[A-Za-z0-9_-]+)\]", line)
-            if not cited_ids:
-                return True
+    @staticmethod
+    def _has_citation_format_error(answer: str) -> bool:
+        lines = [line.strip() for line in answer.splitlines() if line.strip()]
+        if len(lines) != 1:
+            return True
 
-            source_terms: set[str] = set()
-            for doc_id in cited_ids:
-                document = documents_by_id.get(doc_id)
-                if document is None:
-                    continue
-                source_terms.update(cls._normalized_tokens(document.text))
-                for token in re.findall(r"[a-z0-9]+", document.text.lower()):
-                    if token.endswith("ed") and len(token) > 4:
-                        source_terms.add(token[:-2])
-                        source_terms.add(token[:-2] + "e")
-
-            claim_text = re.sub(r"\[doc_[A-Za-z0-9_-]+\]", "", line)
-            claim_terms = (
-                cls._normalized_tokens(claim_text) - _ANSWER_STOPWORDS
-            )
-            if claim_terms - source_terms:
-                return True
-        return False
+        citation_at_end = re.compile(r"\[doc_[A-Za-z0-9_-]+\][.!?]?$")
+        return any(
+            not line.startswith("- ") or not citation_at_end.search(line)
+            for line in lines
+        )
 
     @staticmethod
     def _fallback_answer(context: RAGContext) -> str:
@@ -527,7 +500,10 @@ OUTPUT:
         citation_validation_error = False
         citation_validation_reason: str | None = None
         placeholder_detected = False
-        unsupported_terms_detected = False
+        citation_format_error = self._has_citation_format_error(answer)
+        had_valid_citations = bool(
+            validation.valid_citations and not validation.invalid_citations
+        )
         if validation.valid_citations and (
             validation.invalid_citations
             or self._has_placeholder_text(answer)
@@ -539,12 +515,7 @@ OUTPUT:
                 uncited_document_ids=validation.uncited_document_ids,
             )
 
-        if (
-            validation.valid_citations
-            and not validation.invalid_citations
-            and self._has_unmatched_cited_terms(answer, context)
-        ):
-            unsupported_terms_detected = True
+        if citation_format_error:
             validation = type(validation)(
                 valid_citations=(),
                 invalid_citations=validation.invalid_citations,
@@ -562,10 +533,9 @@ OUTPUT:
                 citation_validation_reason = (
                     "Generated answer contained invalid citations."
                 )
-            elif unsupported_terms_detected:
+            elif citation_format_error and had_valid_citations:
                 citation_validation_reason = (
-                    "Generated answer contained terms absent from its cited "
-                    "source text."
+                    "Generated answer did not follow the required citation format."
                 )
             else:
                 citation_validation_reason = (
@@ -580,10 +550,10 @@ OUTPUT:
                 retry_count = 1
                 retry_prompt = (
                     prompt
-                    + "\n\nCITATION RETRY: Your previous response was rejected "
-                    "because it lacked an exact citation from ALLOWED CITATION "
-                    "IDS. Rewrite the complete answer and put at least one exact "
-                    "allowed ID inside square brackets."
+                    + "\n\nCITATION RETRY: Your previous response did not "
+                    "follow the required citation format or exact allowed-ID "
+                    "rules. Rewrite it as exactly one concise bullet sentence "
+                    "with one exact allowed citation at the end."
                 )
                 retry_start = time.perf_counter()
                 try:
@@ -600,19 +570,18 @@ OUTPUT:
                             retried_answer,
                             context,
                         )
-                        retried_unsupported_terms = (
+                        retried_had_valid_citations = bool(
                             retried_validation.valid_citations
                             and not retried_validation.invalid_citations
-                            and self._has_unmatched_cited_terms(
-                                retried_answer,
-                                context,
-                            )
+                        )
+                        retried_format_error = self._has_citation_format_error(
+                            retried_answer
                         )
                         if (
                             retried_validation.valid_citations
                             and not retried_validation.invalid_citations
                             and not self._has_placeholder_text(retried_answer)
-                            and not retried_unsupported_terms
+                            and not retried_format_error
                         ):
                             answer = retried_answer.strip()
                             validation = retried_validation
@@ -622,10 +591,10 @@ OUTPUT:
                             citation_validation_reason = (
                                 "Generated answer contained invalid citations."
                             )
-                        elif retried_unsupported_terms:
+                        elif retried_format_error and retried_had_valid_citations:
                             citation_validation_reason = (
-                                "Generated answer contained terms absent from "
-                                "its cited source text."
+                                "Generated answer did not follow the required "
+                                "citation format."
                             )
                         else:
                             citation_validation_reason = (

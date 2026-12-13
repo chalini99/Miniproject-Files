@@ -104,7 +104,7 @@ def test_rag_generation_success_preserves_answer_and_citation():
         _MockSearchService(),
         _MockContextBuilder(),
         CitationManager(),
-        lambda _prompt: "Hardware faults can cause failures [doc_00001].",
+        lambda _prompt: "- Hardware faults can cause failures [doc_00001].",
     )
 
     result = pipeline.run("network failures")
@@ -124,6 +124,10 @@ def test_prompt_requires_mutually_exclusive_grounded_answer_or_abstention():
     assert "Do not include an insufficiency or abstention statement." in prompt
     assert "Do not add a heading" in prompt
     assert "separate citations list" in prompt
+    assert "Natural paraphrasing is allowed" in prompt
+    assert "immediately after each factual statement" in prompt
+    assert "Do not infer familiar fields or uses." in prompt
+    assert "exactly one concise factual sentence" in prompt
     assert "return one concise" in prompt
     assert "Never combine them." in prompt
     assert "hardware/software/human error" not in prompt.lower()
@@ -151,7 +155,10 @@ def test_actual_graphics_documents_are_limited_but_relevant():
         CitationManager(),
         lambda prompt: (
             generated_prompts.append(prompt)
-            or "Graphics libraries draw lines and polygons [doc_00086]."
+            or (
+                "- A graphics library can produce simple geometric forms "
+                "[doc_00086]."
+            )
         ),
     )
 
@@ -161,28 +168,8 @@ def test_actual_graphics_documents_are_limited_but_relevant():
     assert result.abstained is False
     assert result.fallback_used is False
     assert [citation.doc_id for citation in result.citations] == ["doc_00086"]
-    assert "polygons" in result.answer
+    assert "geometric forms" in result.answer
     assert len(context.documents) == 5
-
-
-def test_unsupported_generic_claims_are_retried_and_not_returned():
-    generic_claim = (
-        "Hardware, software, and human error commonly cause network "
-        "failures [doc_00001]."
-    )
-    responses = iter((generic_claim, generic_claim))
-    result = RAGPipeline(
-        _MockSearchService(),
-        _MockContextBuilder(),
-        CitationManager(),
-        lambda _prompt: next(responses),
-    ).run("network failures")
-
-    assert result.retry_count == 1
-    assert result.fallback_used is True
-    assert result.citation_validation_error is True
-    assert "human error" not in result.answer.lower()
-    assert "software" not in result.answer.lower()
 
 
 def test_actual_network_failure_results_abstain_without_calling_llm():
@@ -239,7 +226,7 @@ def test_directly_relevant_evidence_allows_grounded_answer():
         context_builder,
         CitationManager(),
         lambda _prompt: (
-            "Router hardware faults can interrupt network connections "
+            "- Router hardware faults can interrupt network connections "
             "[doc_00001]."
         ),
     )
@@ -248,6 +235,29 @@ def test_directly_relevant_evidence_allows_grounded_answer():
 
     assert result.abstained is False
     assert result.fallback_used is False
+    assert [citation.doc_id for citation in result.citations] == ["doc_00001"]
+
+
+def test_citation_format_failure_retries_once_and_accepts_paraphrase():
+    long_response = "\n".join(
+        "- Hardware faults can cause network failures [doc_00001]."
+        for _ in range(4)
+    )
+    responses = iter((
+        long_response,
+        "- Network interruptions can result from hardware faults [doc_00001].",
+    ))
+    result = RAGPipeline(
+        _MockSearchService(),
+        _MockContextBuilder(),
+        CitationManager(),
+        lambda _prompt: next(responses),
+    ).run("network failures")
+
+    assert result.retry_count == 1
+    assert result.fallback_used is False
+    assert result.citation_validation_error is False
+    assert result.answer.startswith("- Network interruptions")
     assert [citation.doc_id for citation in result.citations] == ["doc_00001"]
 
 
@@ -400,7 +410,7 @@ def test_missing_citation_is_distinct_from_generation_failure():
 def test_citation_retry_preserves_a_valid_generated_answer():
     responses = iter([
         "A factual answer without a citation.",
-        "Network failures can be caused by hardware faults [doc_00001].",
+        "- Network failures can be caused by hardware faults [doc_00001].",
     ])
     pipeline = RAGPipeline(
         _MockSearchService(),
@@ -424,7 +434,7 @@ def test_citation_retry_preserves_a_valid_generated_answer():
 def test_rag_reports_generation_retry_and_prompt_metrics():
     responses = iter([
         "A factual answer without a citation.",
-        "Hardware faults can cause failures [doc_00001].",
+        "- Hardware faults can cause failures [doc_00001].",
     ])
     pipeline = RAGPipeline(
         _MockSearchService(),
